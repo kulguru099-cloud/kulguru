@@ -1,0 +1,102 @@
+.footer {
+  background-color: #3A2016;
+  color: #F6ECE0;
+  border-top: 3px solid var(--gold);
+  padding: 56px 0 28px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 36px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(184, 138, 59, 0.25);
+}
+
+@media (min-width: 768px) {
+  .grid {
+    grid-template-columns: 1.3fr 0.8fr 1fr 1.2fr;
+    gap: 32px;
+  }
+}
+
+.brandRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.brandName {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.45rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #FFFDF8;
+}
+
+.brandDesc {
+  color: rgba(246, 236, 224, 0.8);
+  font-size: 0.92rem;
+  line-height: 1.65;
+  max-width: 340px;
+}
+
+.colTitle {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #F2C97D;
+  margin-bottom: 16px;
+}
+
+.linkList {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footerLink {
+  color: rgba(246, 236, 224, 0.85);
+  font-size: 0.93rem;
+  transition: color 0.2s ease;
+}
+
+.footerLink:hover {
+  color: #F2C97D;
+}
+
+.contactItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: rgba(246, 236, 224, 0.88);
+  font-size: 0.92rem;
+  margin-bottom: 12px;
+}
+
+.contactIcon {
+  color: #F2C97D;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.bottomBar {
+  padding-top: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: rgba(246, 236, 224, 0.72);
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .bottomBar {
+    flex-direction: row;
+    text-align: left;
+  }
+}

@@ -1,0 +1,469 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: linear-gradient(180deg, rgba(255, 252, 245, 0.98) 0%, rgba(251, 244, 230, 0.98) 100%);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(184, 138, 59, 0.42);
+  box-shadow: 0 4px 18px rgba(74, 44, 32, 0.06);
+}
+
+.inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  height: 72px;
+}
+
+/* ---------- Brand ---------- */
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+.emblem {
+  display: inline-flex;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 4px 14px rgba(154, 84, 20, 0.18);
+  flex-shrink: 0;
+}
+
+.emblem svg {
+  width: 100%;
+  height: 100%;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.brandName {
+  font-family: var(--font-playfair), Georgia, serif;
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  color: var(--maroon);
+}
+
+.brandTagline {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-playfair), var(--font-devanagari), Georgia, serif;
+  font-size: 0.74rem;
+  font-weight: 500;
+  color: #9A5414;
+  margin-top: 3px;
+  white-space: nowrap;
+}
+
+/* ---------- Desktop links ---------- */
+
+.navLinks {
+  display: none;
+  align-items: center;
+  gap: 24px;
+}
+
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-primary);
+  padding: 10px 2px;
+  position: relative;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+/* underline */
+.navLink::after {
+  content: "";
+  position: absolute;
+  left: -6px;
+  right: -6px;
+  bottom: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, var(--saffron) 20%, var(--saffron) 80%, transparent);
+  transform: scaleX(0);
+  transition: transform 0.25s ease;
+}
+
+/* centre diamond */
+.navLink::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -3px;
+  width: 7px;
+  height: 7px;
+  background-color: var(--saffron);
+  transform: translateX(-50%) rotate(45deg) scale(0);
+  transition: transform 0.25s ease;
+}
+
+.navLink:hover,
+.navLinkActive {
+  color: var(--saffron);
+}
+
+.navLink:hover::after,
+.navLinkActive::after {
+  transform: scaleX(1);
+}
+
+.navLink:hover::before,
+.navLinkActive::before {
+  transform: translateX(-50%) rotate(45deg) scale(1);
+}
+
+.chevron {
+  transition: transform 0.2s ease;
+}
+
+/* ---------- Havan & Puja dropdown ---------- */
+
+.dropdown {
+  position: relative;
+}
+
+.dropdownPanel {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  width: 330px;
+  padding-top: 14px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translate(-50%, 6px);
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s;
+}
+
+.dropdown:hover .dropdownPanel,
+.dropdown:focus-within .dropdownPanel {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.dropdown:hover .chevron,
+.dropdown:focus-within .chevron {
+  transform: rotate(180deg);
+}
+
+.dropdownList {
+  list-style: none;
+  background-color: var(--bg-cream);
+  border: 1px solid rgba(184, 138, 59, 0.45);
+  border-radius: var(--radius-md);
+  box-shadow: 0 18px 40px rgba(74, 44, 32, 0.16);
+  padding: 8px;
+}
+
+.dropdownAll {
+  display: block;
+  padding: 9px 12px;
+  margin-bottom: 4px;
+  border-bottom: 1px dashed rgba(184, 138, 59, 0.4);
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--maroon);
+}
+
+.dropdownAll:hover {
+  color: var(--saffron);
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  transition: background-color 0.15s ease;
+}
+
+.dropdownItem:hover,
+.dropdownItem:focus-visible {
+  background-color: rgba(200, 121, 38, 0.1);
+}
+
+.dropdownText {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.25;
+}
+
+.dropdownName {
+  font-weight: 600;
+  font-size: 0.92rem;
+  color: var(--text-primary);
+}
+
+.dropdownTagline {
+  font-size: 0.76rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Actions ---------- */
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.langSwitch {
+  display: inline-flex;
+  align-items: center;
+  background-color: #FFFDF8;
+  border: 1px solid rgba(184, 138, 59, 0.5);
+  border-radius: 999px;
+  padding: 3px;
+  box-shadow: inset 0 1px 3px rgba(74, 44, 32, 0.06);
+}
+
+.langBtn {
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 6px 10px;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.langBtn:hover:not(.langBtnActive) {
+  color: var(--saffron);
+}
+
+.langBtnActive {
+  background: linear-gradient(180deg, #8A3A2E 0%, var(--maroon) 100%);
+  color: #FFFDF8;
+  box-shadow: 0 2px 8px rgba(112, 45, 45, 0.3);
+}
+
+.bookBtn {
+  display: none;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 26px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #E0953A 0%, var(--saffron) 55%, #A9601A 100%);
+  color: #FFFFFF;
+  font-weight: 700;
+  font-size: 1rem;
+  white-space: nowrap;
+  box-shadow:
+    0 0 0 3px #FFF6E2,
+    0 0 0 4px rgba(184, 138, 59, 0.75),
+    0 8px 20px rgba(200, 121, 38, 0.3);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.bookBtn:hover {
+  transform: translateY(-1px);
+  box-shadow:
+    0 0 0 3px #FFF6E2,
+    0 0 0 4px var(--saffron),
+    0 12px 24px rgba(200, 121, 38, 0.38);
+}
+
+.menuToggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+  border-radius: var(--radius-sm);
+  border: 1px solid rgba(184, 138, 59, 0.45);
+  background-color: #FFFDF8;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+/* ---------- Mobile drawer ---------- */
+
+.mobileMenu {
+  background-color: var(--bg-cream);
+  border-top: 1px solid rgba(184, 138, 59, 0.3);
+  border-bottom: 2px solid var(--gold);
+  padding: 14px 20px 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  max-height: calc(100vh - 72px);
+  overflow-y: auto;
+}
+
+.mobileLink {
+  padding: 11px 14px;
+  border-radius: var(--radius-sm);
+  font-weight: 500;
+  font-size: 1rem;
+  color: var(--text-primary);
+  transition: background-color 0.15s ease;
+}
+
+.mobileLink:hover,
+.mobileLinkActive {
+  background-color: rgba(200, 121, 38, 0.1);
+  color: var(--saffron);
+}
+
+.mobileSubList {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 4px;
+  margin: 0 0 6px 14px;
+  padding-left: 10px;
+  border-left: 1px dashed rgba(184, 138, 59, 0.5);
+}
+
+.mobileSubLink {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 8px;
+  border-radius: var(--radius-sm);
+  font-size: 0.88rem;
+  color: var(--text-primary);
+  line-height: 1.25;
+}
+
+.mobileSubLink:hover {
+  background-color: rgba(200, 121, 38, 0.1);
+  color: var(--saffron);
+}
+
+.mobileBookBtn {
+  margin-top: 10px;
+  width: 100%;
+}
+
+/* ---------- Breakpoints ---------- */
+
+@media (max-width: 379px) {
+  .brandTagline {
+    display: none;
+  }
+
+  .emblem {
+    width: 36px;
+    height: 36px;
+  }
+
+  .brandName {
+    font-size: 1.15rem;
+  }
+
+  .langBtn {
+    padding: 5px 8px;
+    font-size: 0.74rem;
+  }
+}
+
+@media (min-width: 640px) {
+  .inner {
+    height: 82px;
+  }
+
+  .emblem {
+    width: 50px;
+    height: 50px;
+  }
+
+  .brandName {
+    font-size: 1.6rem;
+  }
+
+  .brandTagline {
+    font-size: 0.9rem;
+  }
+
+  .brandTagline::after {
+    content: "";
+    width: 36px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--gold), transparent);
+  }
+
+  .langBtn {
+    padding: 7px 14px;
+    font-size: 0.86rem;
+  }
+
+  .actions {
+    gap: 12px;
+  }
+}
+
+@media (min-width: 1024px) {
+  .navLinks {
+    display: flex;
+  }
+
+  .bookBtn {
+    display: inline-flex;
+  }
+
+  .menuToggle,
+  .mobileMenu {
+    display: none;
+  }
+}
+
+@media (min-width: 1240px) {
+  .inner {
+    height: 100px;
+  }
+
+  .emblem {
+    width: 64px;
+    height: 64px;
+  }
+
+  .brand {
+    gap: 14px;
+  }
+
+  .brandName {
+    font-size: 2.15rem;
+    letter-spacing: 0.06em;
+  }
+
+  .brandTagline {
+    font-size: 1.12rem;
+  }
+
+  .brandTagline::after {
+    width: 48px;
+  }
+
+  .navLinks {
+    gap: 40px;
+  }
+
+  .navLink {
+    font-size: 1.06rem;
+  }
+
+  .actions {
+    gap: 22px;
+  }
+}

@@ -1,0 +1,137 @@
+.cardsGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  margin-bottom: 32px;
+}
+
+@media (min-width: 820px) {
+  .cardsGrid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.card {
+  background-color: var(--bg-cream);
+  border: var(--border-gold);
+  border-radius: var(--radius-md);
+  padding: 26px 24px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card);
+  border-color: var(--saffron);
+}
+
+.iconBox {
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background-color: rgba(200, 121, 38, 0.12);
+  border: 1px solid rgba(184, 138, 59, 0.35);
+  color: var(--saffron);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+}
+
+.cardLabel {
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.09em;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.cardValue {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  line-height: 1.4;
+}
+
+.cardSubtext {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+  margin-top: auto;
+  padding-top: 6px;
+}
+
+.cardAction {
+  margin-top: auto;
+  padding-top: 10px;
+  width: 100%;
+}
+
+.locationCard {
+  background-color: var(--bg-cream);
+  border: var(--border-gold);
+  border-radius: var(--radius-lg);
+  padding: 28px 24px;
+  box-shadow: var(--shadow-soft);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+@media (min-width: 820px) {
+  .locationCard {
+    grid-template-columns: 1.4fr 0.8fr;
+    padding: 36px;
+    gap: 40px;
+  }
+}
+
+.addressHeader {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.addressTitle {
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+  color: var(--maroon);
+}
+
+.addressText {
+  font-size: 1.03rem;
+  color: var(--text-primary);
+  margin-bottom: 12px;
+  line-height: 1.7;
+}
+
+.noteText {
+  font-size: 0.94rem;
+  color: var(--text-muted);
+}
+
+.bookingBox {
+  background-color: var(--bg-primary);
+  border: 1px solid rgba(184, 138, 59, 0.4);
+  border-radius: var(--radius-md);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bookingBoxTitle {
+  font-size: 1.2rem;
+  color: var(--maroon);
+}
+
+.bookingBoxDesc {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  margin-bottom: 4px;
+}
