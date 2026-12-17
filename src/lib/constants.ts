@@ -14,5 +14,5 @@ export const BUSINESS_INFO = {
     "First Floor, Plot No. 5, behind Celebration Mall, Bhuwana, Rajasthan 313001",
   shortAddressHi:
     "प्रथम तल, प्लॉट नं. 5, सेलिब्रेशन मॉल के पीछे, भुवाणा, राजस्थान 313001",
-  siteUrl: "https://kulguru.in",
+  siteUrl: "https://www.kulguru.org",
 } as const;

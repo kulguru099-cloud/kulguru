@@ -608,6 +608,50 @@ export const SERVICES: ServiceItem[] = [
     priceType: "whatsapp",
     image: "/images/temple-diya.jpg",
   },
+
+  // CATEGORY 8: CONSULTATION (43-45)
+  {
+    id: "43",
+    slug: "astrology-consultation",
+    nameEn: "Astrology Consultation",
+    nameHi: "ज्योतिष परामर्श",
+    category: "consultation",
+    descriptionEn:
+      "A one-to-one astrology consultation in which your birth chart (Janma Kundli) is studied and discussed according to traditional Jyotish principles.",
+    descriptionHi:
+      "पारंपरिक ज्योतिष सिद्धांतों के अनुसार आपकी जन्म कुंडली का अध्ययन एवं चर्चा करने वाला व्यक्तिगत ज्योतिष परामर्श।",
+    price: 2100,
+    priceType: "fixed",
+    image: "/images/temple-diya.jpg",
+  },
+  {
+    id: "44",
+    slug: "vastu-consultation",
+    nameEn: "Vastu Consultation",
+    nameHi: "वास्तु परामर्श",
+    category: "consultation",
+    descriptionEn:
+      "A Vastu consultation for residential or commercial spaces, discussed according to traditional Vastu Shastra principles. Details and fee are shared on WhatsApp.",
+    descriptionHi:
+      "पारंपरिक वास्तु शास्त्र के सिद्धांतों के अनुसार निवास या व्यावसायिक स्थल के लिए वास्तु परामर्श। विवरण एवं शुल्क WhatsApp पर बताया जाता है।",
+    price: null,
+    priceType: "whatsapp",
+    image: "/images/puja-kalash.jpg",
+  },
+  {
+    id: "45",
+    slug: "palmistry-consultation",
+    nameEn: "Palmistry",
+    nameHi: "हस्तरेखा परामर्श",
+    category: "consultation",
+    descriptionEn:
+      "A palmistry (Hast Rekha) consultation in which the lines and features of the palm are read and discussed as per traditional Samudrik Shastra.",
+    descriptionHi:
+      "पारंपरिक सामुद्रिक शास्त्र के अनुसार हथेली की रेखाओं एवं चिह्नों का अध्ययन एवं चर्चा करने वाला हस्तरेखा परामर्श।",
+    price: 1500,
+    priceType: "fixed",
+    image: "/images/vedic-yagya.jpg",
+  },
 ];
 
 export function getServiceBySlug(slug: string): ServiceItem | undefined {

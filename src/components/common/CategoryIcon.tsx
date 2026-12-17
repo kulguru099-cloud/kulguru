@@ -194,6 +194,44 @@ function Om({ id }: { id: string }) {
   );
 }
 
+/** North-Indian style Janma Kundli chart. */
+function Kundli({ id }: { id: string }) {
+  return (
+    <>
+      <GoldDefs id={id} />
+      <circle cx="32" cy="32" r="28" fill={`url(#${id}-glow)`} />
+      <rect x="10" y="10" width="44" height="44" rx="3" fill="#FFF6E2" stroke={`url(#${id}-gold)`} strokeWidth="3" />
+      <path d="M10 10 L54 54 M54 10 L10 54" stroke="#C87926" strokeWidth="1.6" />
+      <path d="M32 10 L54 32 L32 54 L10 32 Z" stroke="#702D2D" strokeWidth="1.8" fill="none" />
+      <circle cx="32" cy="21" r="2.6" fill={`url(#${id}-saffron)`} />
+      <circle cx="21" cy="32" r="1.8" fill="#702D2D" />
+      <circle cx="43" cy="32" r="1.8" fill="#702D2D" />
+      <circle cx="32" cy="43" r="1.8" fill="#702D2D" />
+      <path d="M51 4 L52.2 7 L55 8.2 L52.2 9.4 L51 12.4 L49.8 9.4 L47 8.2 L49.8 7 Z" fill="#F7D27C" />
+    </>
+  );
+}
+
+/** Open palm with the principal lines, for palmistry. */
+function Palm({ id }: { id: string }) {
+  return (
+    <>
+      <GoldDefs id={id} />
+      <circle cx="32" cy="34" r="28" fill={`url(#${id}-glow)`} />
+      <rect x="17" y="12" width="7" height="24" rx="3.5" fill={`url(#${id}-saffron)`} />
+      <rect x="24.5" y="7" width="7" height="28" rx="3.5" fill={`url(#${id}-saffron)`} />
+      <rect x="32" y="8" width="7" height="27" rx="3.5" fill={`url(#${id}-saffron)`} />
+      <rect x="39.5" y="13" width="6.5" height="22" rx="3.25" fill={`url(#${id}-saffron)`} />
+      <rect x="9" y="29" width="7" height="20" rx="3.5" fill={`url(#${id}-saffron)`} transform="rotate(-38 12.5 39)" />
+      <path d="M17 30 H46 V46 C46 53 40.5 58 33 58 H29 C22 58 17 53 17 46 Z" fill={`url(#${id}-saffron)`} />
+      <path d="M21 36 C27 38 35 37 43 34" stroke="#702D2D" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+      <path d="M20 42 C27 42 35 43 41 46" stroke="#702D2D" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+      <path d="M24 37 C22 44 24 51 29 55" stroke="#702D2D" strokeWidth="1.5" strokeLinecap="round" fill="none" />
+      <path d="M33 56 C34 49 34 42 36 36" stroke="#FFF2CF" strokeWidth="1.1" strokeLinecap="round" fill="none" opacity="0.8" />
+    </>
+  );
+}
+
 const RENDERERS: Record<CategoryId, (props: { id: string }) => React.ReactElement> = {
   ganpati: Ganpati,
   "lakshmi-prosperity": Lakshmi,
@@ -202,6 +240,7 @@ const RENDERERS: Record<CategoryId, (props: { id: string }) => React.ReactElemen
   "graha-puja": Graha,
   vastu: Vastu,
   "other-rituals": Om,
+  consultation: Kundli,
 };
 
 interface CategoryIconProps {
@@ -229,6 +268,30 @@ export default function CategoryIcon({
       className={className}
     >
       <Renderer id={`kg-${category}${idSuffix}`} />
+    </svg>
+  );
+}
+
+/** Palm illustration used for the palmistry consultation card. */
+export function PalmIcon({
+  size = 64,
+  className,
+  idSuffix = "",
+}: {
+  size?: number;
+  className?: string;
+  idSuffix?: string;
+}) {
+  return (
+    <svg
+      width={size}
+      height={size}
+      viewBox="0 0 64 64"
+      fill="none"
+      aria-hidden="true"
+      className={className}
+    >
+      <Palm id={`kg-palm${idSuffix}`} />
     </svg>
   );
 }

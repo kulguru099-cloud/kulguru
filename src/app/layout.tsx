@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     template: "%s | KULGURU – Havan & Puja Services",
   },
   description:
-    "Explore traditional Vedic Havan, Yagya, and Puja services with KULGURU in Bhuwana, Udaipur, Rajasthan. Browse 42 sacred rituals and connect directly on WhatsApp for booking enquiries.",
+    "Explore traditional Vedic Havan, Yagya, and Puja services with KULGURU in Bhuwana, Udaipur, Rajasthan. Browse 42 sacred rituals plus Astrology, Vastu and Palmistry consultations, and connect directly on WhatsApp for booking enquiries.",
   keywords: [
     "Kulguru Havan Services",
     "Havan and Puja Services",
@@ -46,6 +46,9 @@ export const metadata: Metadata = {
     "Vedic Havan Services",
     "Havan Puja in Udaipur",
     "Puja Services in Bhuwana",
+    "Astrology Consultation",
+    "Vastu Consultation",
+    "Palmistry",
     "Vastu Shanti Puja Udaipur",
     "Ganpati Yagya",
   ],

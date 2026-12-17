@@ -50,6 +50,15 @@ export interface Translations {
     next: string;
     highlights: string[];
   };
+  consultation: {
+    eyebrow: string;
+    heading: string;
+    subtitle: string;
+    feeLabel: string;
+    bookButton: string;
+    enquireWhatsApp: string;
+    note: string;
+  };
   steps: {
     eyebrow: string;
     heading: string;
@@ -246,7 +255,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         "Discover commonly requested rituals with transparent pricing or direct WhatsApp enquiry.",
       viewDetails: "View Details",
       enquireWhatsApp: "Enquire on WhatsApp",
-      viewAll: "View All 42 Services",
+      viewAll: "View All 45 Services",
       feeLabel: "Dakshina / Fee",
       prev: "Previous services",
       next: "Next services",
@@ -256,6 +265,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         "Direct WhatsApp Communication",
         "Simple Booking Process",
       ],
+    },
+    consultation: {
+      eyebrow: "Personal Guidance",
+      heading: "Book your Consultation",
+      subtitle:
+        "Connect with Kulguru for one-to-one Astrology, Vastu, and Palmistry consultations.",
+      feeLabel: "Consultation Fee",
+      bookButton: "Book Consultation",
+      enquireWhatsApp: "Enquire on WhatsApp",
+      note: "Consultation timing and mode are discussed with you on WhatsApp after your enquiry.",
     },
     steps: {
       eyebrow: "Simple Process",
@@ -293,7 +312,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       points: [
         {
           title: "Wide Range of Services",
-          desc: "Explore multiple Havan, Yagya, Archana, and Puja services across seven categories.",
+          desc: "Explore multiple Havan, Yagya, Archana, and Puja services and consultations across eight categories.",
         },
         {
           title: "Easy Service Discovery",
@@ -341,7 +360,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       eyebrow: "Complete Catalogue",
       title: "Havan & Puja Services",
       subtitle:
-        "Explore all 42 traditional Havan, Yagya, Archana, and Anushthan services. Search in English or Hindi, or filter by category.",
+        "Explore all 45 Havan, Yagya, Puja and consultation services. Search in English or Hindi, or filter by category.",
       searchPlaceholder: "Search by service name or category (English / हिन्दी)...",
       allCategories: "All Services",
       showingCount: "Showing",
@@ -368,15 +387,15 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
     bookingPage: {
       eyebrow: "Booking Enquiry",
-      title: "Book a Havan or Puja Service",
+      title: "Book a Havan, Puja or Consultation",
       subtitle:
         "Fill in your details below to prepare your booking enquiry and continue directly to WhatsApp.",
       fullNameLabel: "Full Name",
       fullNamePlaceholder: "Enter your full name",
       mobileLabel: "Mobile Number",
       mobilePlaceholder: "Enter 10-digit mobile number",
-      serviceLabel: "Selected Havan / Puja",
-      servicePlaceholder: "Select a Havan or Puja service",
+      serviceLabel: "Selected Havan / Puja / Consultation",
+      servicePlaceholder: "Select a Havan, Puja or Consultation",
       dateLabel: "Preferred Date",
       timeLabel: "Preferred Time",
       locationLabel: "City / Location",
@@ -414,7 +433,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       introP1:
         "Kulguru is a spiritual service provider offering traditional Hindu Havan, Yagya, Archana, and Puja services. Located in Bhuwana, Rajasthan, we aim to make it straightforward for individuals and families to explore traditional Vedic rituals and enquire about bookings.",
       introP2:
-        "Our website brings together a comprehensive catalogue of 42 rituals across seven distinct categories—ranging from Ganpati Anushthan and Mahalakshmi Yagya to Vivah, Graha Shanti, and Vastu rituals.",
+        "Our website brings together a catalogue of 42 rituals and 3 consultations across eight categories—ranging from Ganpati Anushthan and Mahalakshmi Yagya to Vivah, Graha Shanti, and Vastu rituals, along with Astrology, Vastu, and Palmistry consultations.",
       servicesHeading: "Havan & Puja Services",
       servicesP1:
         "Every ceremony listed on Kulguru is presented with clear naming and transparent pricing where fixed, or direct WhatsApp consultation for customized rituals.",
@@ -429,12 +448,12 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       exploreButton: "Explore Services",
       altTitle: "कुलगुरु के बारे में",
       breadcrumbHome: "Home",
-      archCaption: "42 Rituals · 7 Categories",
+      archCaption: "45 Services · 8 Categories",
       introEyebrow: "Introduction",
       facts: [
         { value: "42", label: "Rituals in our catalogue" },
-        { value: "7", label: "Service categories" },
-        { value: "2", label: "Languages – English & Hindi" },
+        { value: "3", label: "Consultations" },
+        { value: "8", label: "Service categories" },
       ],
       servicesEyebrow: "What We Offer",
       servicesCountLabel: "services",
@@ -515,7 +534,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         "स्पष्ट मूल्य या सीधी WhatsApp पूछताछ के साथ प्रमुख वैदिक अनुष्ठानों की जानकारी प्राप्त करें।",
       viewDetails: "विवरण देखें",
       enquireWhatsApp: "WhatsApp पर पूछें",
-      viewAll: "सभी 42 सेवाएँ देखें",
+      viewAll: "सभी 45 सेवाएँ देखें",
       feeLabel: "दक्षिणा / शुल्क",
       prev: "पिछली सेवाएँ",
       next: "अगली सेवाएँ",
@@ -525,6 +544,16 @@ export const TRANSLATIONS: Record<Language, Translations> = {
         "सीधा WhatsApp संवाद",
         "सरल बुकिंग प्रक्रिया",
       ],
+    },
+    consultation: {
+      eyebrow: "व्यक्तिगत मार्गदर्शन",
+      heading: "अपना परामर्श बुक करें",
+      subtitle:
+        "ज्योतिष, वास्तु एवं हस्तरेखा के व्यक्तिगत परामर्श के लिए कुलगुरु से जुड़ें।",
+      feeLabel: "परामर्श शुल्क",
+      bookButton: "परामर्श बुक करें",
+      enquireWhatsApp: "WhatsApp पर पूछें",
+      note: "पूछताछ के बाद परामर्श का समय और माध्यम WhatsApp पर आपके साथ तय किया जाता है।",
     },
     steps: {
       eyebrow: "सरल प्रक्रिया",
@@ -561,7 +590,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       points: [
         {
           title: "अनेक हवन एवं पूजा सेवाएँ",
-          desc: "सात श्रेणियों में विभिन्न हवन, यज्ञ, अर्चना और पूजा अनुष्ठानों की जानकारी प्राप्त करें।",
+          desc: "आठ श्रेणियों में विभिन्न हवन, यज्ञ, अर्चना, पूजा एवं परामर्श सेवाओं की जानकारी प्राप्त करें।",
         },
         {
           title: "आसान सेवा खोज",
@@ -609,7 +638,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       eyebrow: "संपूर्ण सेवा सूची",
       title: "हवन एवं पूजा सेवाएँ",
       subtitle:
-        "सभी 42 पारंपरिक हवन, यज्ञ, अर्चना और अनुष्ठान सेवाओं को देखें। अंग्रेज़ी या हिन्दी में खोजें या श्रेणी चुनें।",
+        "सभी 45 हवन, यज्ञ, पूजा एवं परामर्श सेवाओं को देखें। अंग्रेज़ी या हिन्दी में खोजें या श्रेणी चुनें।",
       searchPlaceholder: "सेवा का नाम या श्रेणी खोजें (हिन्दी / English)...",
       allCategories: "सभी सेवाएँ",
       showingCount: "प्रदर्शित:",
@@ -636,15 +665,15 @@ export const TRANSLATIONS: Record<Language, Translations> = {
     },
     bookingPage: {
       eyebrow: "बुकिंग पूछताछ",
-      title: "हवन या पूजा सेवा बुक करें",
+      title: "हवन, पूजा या परामर्श बुक करें",
       subtitle:
         "अपनी बुकिंग पूछताछ तैयार करने और सीधे WhatsApp पर जाने के लिए नीचे अपना विवरण भरें।",
       fullNameLabel: "पूरा नाम",
       fullNamePlaceholder: "अपना पूरा नाम दर्ज करें",
       mobileLabel: "मोबाइल नंबर",
       mobilePlaceholder: "10 अंकों का मोबाइल नंबर दर्ज करें",
-      serviceLabel: "चयनित हवन / पूजा",
-      servicePlaceholder: "हवन या पूजा सेवा चुनें",
+      serviceLabel: "चयनित हवन / पूजा / परामर्श",
+      servicePlaceholder: "हवन, पूजा या परामर्श चुनें",
       dateLabel: "पसंदीदा तिथि",
       timeLabel: "पसंदीदा समय",
       locationLabel: "शहर / स्थान",
@@ -682,7 +711,7 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       introP1:
         "कुलगुरु पारंपरिक हिंदू हवन, यज्ञ, अर्चना और पूजा सेवाएँ प्रदान करने वाला एक आध्यात्मिक सेवा प्रदाता है। भुवाणा, राजस्थान में स्थित, हमारा उद्देश्य व्यक्तियों और परिवारों के लिए पारंपरिक वैदिक अनुष्ठानों की जानकारी प्राप्त करना और बुकिंग के लिए संपर्क करना सरल बनाना है।",
       introP2:
-        "हमारी वेबसाइट सात प्रमुख श्रेणियों में 42 अनुष्ठानों की संपूर्ण सूची प्रस्तुत करती है—जिसमें गणपति अनुष्ठान और महालक्ष्मी यज्ञ से लेकर विवाह, ग्रह शांति और वास्तु अनुष्ठान तक शामिल हैं।",
+        "हमारी वेबसाइट आठ श्रेणियों में 42 अनुष्ठानों और 3 परामर्श सेवाओं की सूची प्रस्तुत करती है—जिसमें गणपति अनुष्ठान और महालक्ष्मी यज्ञ से लेकर विवाह, ग्रह शांति और वास्तु अनुष्ठान, तथा ज्योतिष, वास्तु एवं हस्तरेखा परामर्श शामिल हैं।",
       servicesHeading: "हवन एवं पूजा सेवाएँ",
       servicesP1:
         "कुलगुरु पर सूचीबद्ध प्रत्येक अनुष्ठान स्पष्ट नाम और पारदर्शी शुल्क (जहाँ निर्धारित है) या विशेष अनुष्ठानों के लिए सीधे WhatsApp परामर्श के साथ उपलब्ध है।",
@@ -697,12 +726,12 @@ export const TRANSLATIONS: Record<Language, Translations> = {
       exploreButton: "सेवाएँ देखें",
       altTitle: "About Kulguru",
       breadcrumbHome: "होम",
-      archCaption: "42 अनुष्ठान · 7 श्रेणियाँ",
+      archCaption: "45 सेवाएँ · 8 श्रेणियाँ",
       introEyebrow: "परिचय",
       facts: [
         { value: "42", label: "सूचीबद्ध अनुष्ठान" },
-        { value: "7", label: "सेवा श्रेणियाँ" },
-        { value: "2", label: "भाषाएँ – हिन्दी एवं अंग्रेज़ी" },
+        { value: "3", label: "परामर्श सेवाएँ" },
+        { value: "8", label: "सेवा श्रेणियाँ" },
       ],
       servicesEyebrow: "हमारी सेवाएँ",
       servicesCountLabel: "सेवाएँ",

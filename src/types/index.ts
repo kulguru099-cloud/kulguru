@@ -7,7 +7,8 @@ export type CategoryId =
   | "shanti-nivaran"
   | "graha-puja"
   | "vastu"
-  | "other-rituals";
+  | "other-rituals"
+  | "consultation";
 
 export type PriceType = "fixed" | "whatsapp";
 

@@ -5,7 +5,7 @@ import AboutContent from "@/components/about/AboutContent";
 export const metadata: Metadata = {
   title: "About Kulguru",
   description:
-    "Learn about KULGURU – Havan & Puja Services in Bhuwana, Rajasthan, our 7 sacred service categories, and our simple WhatsApp booking enquiry process.",
+    "Learn about KULGURU – Havan & Puja Services in Bhuwana, Rajasthan, our 8 service categories, and our simple WhatsApp booking enquiry process.",
   alternates: {
     canonical: "/about",
   },

@@ -85,6 +85,18 @@ export const CATEGORIES: CategoryItem[] = [
       "आपकी आवश्यकता के अनुसार विशेष वैदिक अनुष्ठान एवं पारंपरिक उपचार विधियाँ।",
     image: "/images/vedic-yagya.jpg",
   },
+  {
+    id: "consultation",
+    nameEn: "Consultation",
+    nameHi: "परामर्श",
+    taglineEn: "Astrology · Vastu · Palmistry",
+    taglineHi: "ज्योतिष · वास्तु · हस्तरेखा",
+    descriptionEn:
+      "One-to-one Astrology, Vastu, and Palmistry consultations discussed according to traditional principles.",
+    descriptionHi:
+      "पारंपरिक सिद्धांतों के अनुसार व्यक्तिगत ज्योतिष, वास्तु एवं हस्तरेखा परामर्श।",
+    image: "/images/temple-diya.jpg",
+  },
 ];
 
 export function getCategoryById(id: string): CategoryItem | undefined {

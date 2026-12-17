@@ -582,10 +582,10 @@
   }
 }
 
-@media (min-width: 1180px) {
+@media (min-width: 1240px) {
   .catGrid {
-    --cat-cols: 7;
-    --cat-gap: 14px;
+    --cat-cols: 8;
+    --cat-gap: 12px;
   }
 
   .catCard {
@@ -604,7 +604,7 @@
 
 @media (min-width: 1400px) {
   .catGrid {
-    --cat-gap: 20px;
+    --cat-gap: 16px;
   }
 
   /* Split arrows to the screen edges, as on wide screens there is room */
