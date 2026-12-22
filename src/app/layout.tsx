@@ -6,6 +6,7 @@ import Navbar from "@/components/layout/Navbar";
 import Footer from "@/components/layout/Footer";
 import WhatsAppButton from "@/components/common/WhatsAppButton";
 import { BUSINESS_INFO } from "@/lib/constants";
+import { SITE_NAME, socialMetadata } from "@/lib/og";
 import { getLocalBusinessSchema } from "@/lib/seo";
 import JsonLd from "@/components/common/JsonLd";
 import "./globals.css";
@@ -62,30 +63,12 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  openGraph: {
-    type: "website",
-    locale: "en_IN",
-    alternateLocale: ["hi_IN"],
-    siteName: "KULGURU – Havan & Puja Services",
-    title: "KULGURU – Havan & Puja Services",
+  ...socialMetadata({
+    title: SITE_NAME,
     description:
       "Explore sacred Havan and Puja rituals and connect with Kulguru on WhatsApp for your booking enquiry.",
-    images: [
-      {
-        url: "/images/hero-havan.jpg",
-        width: 1200,
-        height: 675,
-        alt: "Sacred Vedic Havan Kund – KULGURU",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "KULGURU – Havan & Puja Services",
-    description:
-      "Explore traditional Vedic Havan, Yagya, and Puja services with KULGURU in Bhuwana, Udaipur, Rajasthan.",
-    images: ["/images/hero-havan.jpg"],
-  },
+    path: "/",
+  }),
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

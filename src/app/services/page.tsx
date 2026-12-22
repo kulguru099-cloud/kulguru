@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 import type { Metadata } from "next";
+import { socialMetadata } from "@/lib/og";
 import ServicesCatalog from "@/components/services/ServicesCatalog";
 
 export const metadata: Metadata = {
@@ -9,13 +10,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/services",
   },
-  openGraph: {
+  ...socialMetadata({
     title: "Havan & Puja Services Catalogue | KULGURU",
     description:
       "Browse all 45 Havan, Yagya, Puja and consultation services offered by KULGURU across 8 categories.",
-    url: "/services",
-    images: ["/images/puja-kalash.jpg"],
-  },
+    path: "/services",
+  }),
 };
 
 export default function ServicesPage() {

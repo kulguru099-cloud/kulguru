@@ -6,7 +6,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "og:generate": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/generate-og-images.mts"
   },
   "dependencies": {
     "lucide-react": "^1.91.0",

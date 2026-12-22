@@ -1,4 +1,4 @@
-import { CategoryItem } from "@/types";
+import type { CategoryItem } from "@/types";
 
 export const CATEGORIES: CategoryItem[] = [
   {

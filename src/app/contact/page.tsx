@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import { socialMetadata } from "@/lib/og";
 import ContactContent from "@/components/contact/ContactContent";
 
 export const metadata: Metadata = {
@@ -9,13 +10,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/contact",
   },
-  openGraph: {
+  ...socialMetadata({
     title: "Contact Kulguru | KULGURU – Havan & Puja Services",
     description:
       "Contact KULGURU in Bhuwana, Udaipur, Rajasthan. Call 8908907865 or chat on WhatsApp.",
-    url: "/contact",
-    images: ["/images/temple-diya.jpg"],
-  },
+    path: "/contact",
+  }),
 };
 
 export default function ContactPage() {

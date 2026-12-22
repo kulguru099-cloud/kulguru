@@ -1,4 +1,4 @@
-import { ServiceItem } from "@/types";
+import type { ServiceItem } from "@/types";
 
 export const SERVICES: ServiceItem[] = [
   // CATEGORY 1: GANPATI (1-12)

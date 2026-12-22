@@ -1,5 +1,6 @@
 import React, { Suspense } from "react";
 import type { Metadata } from "next";
+import { socialMetadata } from "@/lib/og";
 import BookingForm from "@/components/booking/BookingForm";
 
 export const metadata: Metadata = {
@@ -9,13 +10,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/book",
   },
-  openGraph: {
+  ...socialMetadata({
     title: "Book Havan & Puja Service | KULGURU",
     description:
       "Submit a Havan or Puja booking enquiry with KULGURU and continue directly to WhatsApp.",
-    url: "/book",
-    images: ["/images/hero-havan.jpg"],
-  },
+    path: "/book",
+  }),
 };
 
 export default function BookPage() {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { SITE_NAME, socialMetadata } from "@/lib/og";
 import Hero from "@/components/home/Hero";
 import Introduction from "@/components/home/Introduction";
 import FeaturedServices from "@/components/home/FeaturedServices";
@@ -14,6 +15,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/",
   },
+  ...socialMetadata({
+    title: SITE_NAME,
+    description:
+      "Explore sacred Havan and Puja rituals and connect with Kulguru on WhatsApp for your booking enquiry.",
+    path: "/",
+  }),
 };
 
 export default function HomePage() {

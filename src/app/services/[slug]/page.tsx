@@ -9,6 +9,7 @@ import {
 import ServiceDetailView from "@/components/services/ServiceDetailView";
 import JsonLd from "@/components/common/JsonLd";
 import { BUSINESS_INFO } from "@/lib/constants";
+import { serviceOgImage, socialMetadata } from "@/lib/og";
 import { getBreadcrumbSchema, getServiceSchema } from "@/lib/seo";
 
 export async function generateStaticParams() {
@@ -37,11 +38,12 @@ export async function generateMetadata({
     alternates: {
       canonical: `/services/${service.slug}`,
     },
-    openGraph: {
-      title: `${service.nameEn} | KULGURU`,
+    ...socialMetadata({
+      title: `${service.nameEn} (${service.nameHi}) | KULGURU`,
       description: service.descriptionEn,
-      images: [service.image],
-    },
+      path: `/services/${service.slug}`,
+      image: serviceOgImage(service),
+    }),
   };
 }
 

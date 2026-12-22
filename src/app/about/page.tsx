@@ -1,5 +1,6 @@
 import React from "react";
 import type { Metadata } from "next";
+import { socialMetadata } from "@/lib/og";
 import AboutContent from "@/components/about/AboutContent";
 
 export const metadata: Metadata = {
@@ -9,13 +10,12 @@ export const metadata: Metadata = {
   alternates: {
     canonical: "/about",
   },
-  openGraph: {
+  ...socialMetadata({
     title: "About Kulguru | KULGURU – Havan & Puja Services",
     description:
       "Learn about KULGURU – Havan & Puja Services in Bhuwana, Udaipur, Rajasthan.",
-    url: "/about",
-    images: ["/images/vedic-yagya.jpg"],
-  },
+    path: "/about",
+  }),
 };
 
 export default function AboutPage() {
