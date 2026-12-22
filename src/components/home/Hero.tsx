@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ChevronLeft, ChevronRight, ArrowDown } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
-import { BUSINESS_INFO } from "@/lib/constants";
+import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 import {
   MandalaWatermark,
   WhatsAppIcon,
@@ -43,7 +43,7 @@ function OmMark() {
 }
 
 export default function Hero() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
 
@@ -124,7 +124,7 @@ export default function Hero() {
               <ArrowRight size={19} aria-hidden="true" />
             </Link>
             <a
-              href={BUSINESS_INFO.whatsappUrl}
+              href={buildGeneralWhatsAppUrl(lang)}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.ghostBtn}

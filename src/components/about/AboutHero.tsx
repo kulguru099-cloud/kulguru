@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight, ChevronRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
-import { BUSINESS_INFO } from "@/lib/constants";
+import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 import {
   LotusOrnament,
   MandalaWatermark,
@@ -15,7 +15,7 @@ import {
 import styles from "./About.module.css";
 
 export default function AboutHero() {
-  const { t } = useLanguage();
+  const { lang, t } = useLanguage();
 
   return (
     <section className={styles.hero} aria-labelledby="about-title">
@@ -62,7 +62,7 @@ export default function AboutHero() {
               <ArrowRight size={18} aria-hidden="true" />
             </Link>
             <a
-              href={BUSINESS_INFO.whatsappUrl}
+              href={buildGeneralWhatsAppUrl(lang)}
               target="_blank"
               rel="noopener noreferrer"
               className={styles.ghostBtn}

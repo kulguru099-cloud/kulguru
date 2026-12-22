@@ -87,7 +87,7 @@ export default function Consultations() {
                       <span>{t.consultation.bookButton}</span>
                     </Link>
                     <a
-                      href={buildServiceWhatsAppUrl(service.nameEn)}
+                      href={buildServiceWhatsAppUrl(lang === "hi" ? service.nameHi : service.nameEn, lang)}
                       target="_blank"
                       rel="noopener noreferrer"
                       className={styles.waBtn}

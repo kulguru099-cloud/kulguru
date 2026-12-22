@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Phone, MessageCircle, MapPin } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 import { BUSINESS_INFO } from "@/lib/constants";
 import { KulguruEmblem } from "@/components/common/SacredMotifs";
 import styles from "./Footer.module.css";
@@ -70,7 +71,7 @@ export default function Footer() {
                 aria-hidden="true"
               />
               <a
-                href={BUSINESS_INFO.whatsappUrl}
+                href={buildGeneralWhatsAppUrl(lang)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.footerLink}

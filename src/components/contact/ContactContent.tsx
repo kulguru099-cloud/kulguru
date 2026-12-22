@@ -11,6 +11,7 @@ import {
   ArrowRight,
 } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 import { BUSINESS_INFO } from "@/lib/constants";
 import styles from "./ContactContent.module.css";
 
@@ -82,7 +83,7 @@ export default function ContactContent() {
               <div className={styles.cardValue}>+91 {BUSINESS_INFO.phone}</div>
               <div className={styles.cardAction}>
                 <a
-                  href={BUSINESS_INFO.whatsappUrl}
+                  href={buildGeneralWhatsAppUrl(lang)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-whatsapp"

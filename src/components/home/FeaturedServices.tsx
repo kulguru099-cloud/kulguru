@@ -91,7 +91,7 @@ function FeaturedCard({ service }: { service: ServiceItem }) {
             <ArrowRight size={16} aria-hidden="true" />
           </Link>
           <a
-            href={buildServiceWhatsAppUrl(service.nameEn)}
+            href={buildServiceWhatsAppUrl(lang === "hi" ? service.nameHi : service.nameEn, lang)}
             target="_blank"
             rel="noopener noreferrer"
             className={styles.whatsappBtn}

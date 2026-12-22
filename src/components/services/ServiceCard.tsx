@@ -27,7 +27,7 @@ export default function ServiceCard({ service }: ServiceCardProps) {
       : category.nameEn
     : "";
   const priceText = formatPrice(service.price, lang);
-  const whatsappHref = buildServiceWhatsAppUrl(service.nameEn);
+  const whatsappHref = buildServiceWhatsAppUrl(lang === "hi" ? service.nameHi : service.nameEn, lang);
 
   return (
     <article className={styles.card}>

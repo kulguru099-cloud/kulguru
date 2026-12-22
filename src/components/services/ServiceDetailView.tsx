@@ -31,7 +31,7 @@ export default function ServiceDetailView({
       : category.nameEn
     : "";
   const priceText = formatPrice(service.price, lang);
-  const whatsappUrl = buildServiceWhatsAppUrl(service.nameEn);
+  const whatsappUrl = buildServiceWhatsAppUrl(lang === "hi" ? service.nameHi : service.nameEn, lang);
 
   return (
     <>

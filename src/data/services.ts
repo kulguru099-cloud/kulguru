@@ -14,7 +14,7 @@ export const SERVICES: ServiceItem[] = [
       "भगवान गणेश को समर्पित पारंपरिक गणपति ऋण मोचन अनुष्ठान, जो वैदिक मंत्रों और हवन आहुतियों के साथ संपन्न किया जाता है।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/ganpati-rinn-rin-mochan.jpg",
     featured: true,
   },
   {
@@ -29,7 +29,7 @@ export const SERVICES: ServiceItem[] = [
       "शास्त्रीय विधि-विधान एवं पवित्र मंत्रोच्चार के साथ संपन्न होने वाला विशेष वैदिक गणपति उच्चाटन अनुष्ठान।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/ganpati-ucchatan.jpg",
   },
   {
     id: "3",
@@ -43,7 +43,7 @@ export const SERVICES: ServiceItem[] = [
       "मंगलकामना एवं कल्याण के लिए पवित्र अग्नि आहुतियों और वैदिक पाठ के साथ संपन्न होने वाला गणपति आयुष्य यज्ञ।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/ganpati-ayushya-aayur-raksha-yagya.jpg",
   },
   {
     id: "4",
@@ -57,7 +57,7 @@ export const SERVICES: ServiceItem[] = [
       "पुष्प एवं पारंपरिक पूजन सामग्री के साथ भगवान गणेश के सहस्रनामों का भक्तिपूर्ण पाठ और अर्चना।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/ganpati-sahasranam-archana.jpg",
   },
   {
     id: "5",
@@ -71,7 +71,7 @@ export const SERVICES: ServiceItem[] = [
       "श्री गणेश को समर्पित पारंपरिक मोदक अर्पण और वैदिक तर्पण मंत्रों के साथ संपन्न होने वाला मंगल अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/ganpati-sahasra-modak-modak-tarpan.jpg",
   },
   {
     id: "6",
@@ -85,7 +85,7 @@ export const SERVICES: ServiceItem[] = [
       "पवित्र हवन कुंड के समक्ष शुभ आरंभ और मंगलकामना के लिए संपन्न होने वाला संपूर्ण वैदिक गणपति यज्ञ।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/ganpati-yagya.jpg",
     featured: true,
   },
   {
@@ -100,7 +100,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक मंत्रों के साथ आठ पवित्र द्रव्यों की आहुति द्वारा संपन्न होने वाला पारंपरिक अष्टद्रव्य गणपति अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/ashtadravya-ganpati-anushthan.jpg",
   },
   {
     id: "8",
@@ -114,7 +114,7 @@ export const SERVICES: ServiceItem[] = [
       "कलश स्थापना, विस्तृत वैदिक मंत्रोच्चार एवं हवन के साथ संपन्न होने वाली बृहद् विनायक अर्चना।",
     price: 8000,
     priceType: "fixed",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/brihad-vinayak-archana.jpg",
   },
   {
     id: "9",
@@ -128,7 +128,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक प्रार्थना एवं गणपति पूजन के साथ संपन्न होने वाली संक्षिप्त एवं शांत लघु विनायक अर्चना।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/laghu-vinayak-archana.jpg",
   },
   {
     id: "10",
@@ -142,7 +142,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक मंत्रों एवं पारिवारिक मंगलकामना के साथ संपन्न की जाने वाली पारंपरिक गणपति अर्चना।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/santaan-prapti-ganpati-archana.jpg",
   },
   {
     id: "11",
@@ -156,7 +156,7 @@ export const SERVICES: ServiceItem[] = [
       "शांति एवं संबल की प्रार्थना हेतु पवित्र मंत्रों और हवन के साथ संपन्न होने वाला गणपति अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/rog-sankat-nivaran-ganpati-anushthan.jpg",
   },
   {
     id: "12",
@@ -170,7 +170,7 @@ export const SERVICES: ServiceItem[] = [
       "विस्तृत वैदिक विधि, पवित्र आहुतियों एवं महाहवन के साथ संपन्न होने वाला भव्य गणपति महायज्ञ।",
     price: 8000,
     priceType: "fixed",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/ganpati-mahayagya.jpg",
   },
 
   // CATEGORY 2: LAKSHMI & PROSPERITY (13-19)
@@ -186,7 +186,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक सूक्तों, कमल पुष्प अर्पण एवं पवित्र हवन विधि के साथ संपन्न होने वाला पारंपरिक महालक्ष्मी यज्ञ।",
     price: 8000,
     priceType: "fixed",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/mahalakshmi-yagya.jpg",
     featured: true,
   },
   {
@@ -201,7 +201,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक श्री सूक्त पाठ एवं पवित्र अग्नि आहुतियों के साथ संपन्न होने वाला पावन श्री यज्ञ।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/shri-yagya.jpg",
   },
   {
     id: "15",
@@ -215,7 +215,7 @@ export const SERVICES: ServiceItem[] = [
       "शास्त्रोक्त विधि, अर्चना एवं भक्ति भाव के साथ संपन्न होने वाला पारंपरिक श्री विद्या अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/shri-vidya-anushthan.jpg",
   },
   {
     id: "16",
@@ -229,7 +229,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक वैदिक प्रार्थनाओं एवं पवित्र पूजन सामग्री के साथ संपन्न होने वाला कुबेर अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/kuber-anushthan.jpg",
   },
   {
     id: "17",
@@ -243,7 +243,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक पूजा पद्धति और पवित्र मंत्रोच्चार के अनुसार संपन्न होने वाला श्री लक्ष्मी प्रयोग।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/shri-lakshmi-prayog.jpg",
   },
   {
     id: "18",
@@ -257,7 +257,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक प्रार्थनाओं और विधिपूर्वक पूजन के समन्वय से संपन्न होने वाला सुदर्शन लक्ष्मी प्रयोग।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/sudarshan-lakshmi-prayog.jpg",
   },
   {
     id: "19",
@@ -271,7 +271,7 @@ export const SERVICES: ServiceItem[] = [
       "कलश पूजन एवं वैदिक मंत्रों के साथ संपन्न होने वाला पारंपरिक कुबेर पूजन एवं अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/kuber-anushthan-kuber-pujan.jpg",
   },
 
   // CATEGORY 3: MARRIAGE (20-24)
@@ -287,7 +287,7 @@ export const SERVICES: ServiceItem[] = [
       "वर पक्ष के लिए वैदिक विधि-विधान और पवित्र मंत्रों के साथ संपन्न होने वाला गंधर्व विवाह अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/gandharva-vivah-anushthan-male.jpg",
   },
   {
     id: "21",
@@ -301,7 +301,7 @@ export const SERVICES: ServiceItem[] = [
       "वधू पक्ष के लिए वैदिक विधि-विधान और पवित्र मंत्रों के साथ संपन्न होने वाला गंधर्व विवाह अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/gandharva-vivah-anushthan-female.jpg",
   },
   {
     id: "22",
@@ -315,7 +315,7 @@ export const SERVICES: ServiceItem[] = [
       "पवित्र अग्नि, वैदिक मंत्रों और पारंपरिक रीति-रिवाजों के साथ संपन्न होने वाला ब्रह्म विवाह संस्कार।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/brahma-vivah.jpg",
   },
   {
     id: "23",
@@ -329,7 +329,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक ज्योतिषीय परंपरा के अनुसार वर के लिए संपन्न किया जाने वाला पारंपरिक अर्क विवाह अनुष्ठान।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/ardh-arka-vivah-male.jpg",
     featured: true,
   },
   {
@@ -344,7 +344,7 @@ export const SERVICES: ServiceItem[] = [
       "कलश पूजन एवं वैदिक मंत्रोच्चार के साथ वधू के लिए संपन्न किया जाने वाला पारंपरिक कुंभ विवाह अनुष्ठान।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/kumbh-vivah-female.jpg",
   },
 
   // CATEGORY 4: SHANTI & NIVARAN (25-28)
@@ -360,7 +360,7 @@ export const SERVICES: ServiceItem[] = [
       "रुद्राभिषेक, नाग पूजन एवं वैदिक हवन के साथ संपन्न होने वाला पारंपरिक काल सर्प शांति अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/kaal-sarp-anushthan.jpg",
   },
   {
     id: "26",
@@ -374,7 +374,7 @@ export const SERVICES: ServiceItem[] = [
       "शांति एवं सुरक्षा की प्रार्थना हेतु वैदिक मंत्रों और पवित्र हवन के साथ संपन्न होने वाला अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/shatru-shaman-prayog.jpg",
   },
   {
     id: "27",
@@ -388,7 +388,7 @@ export const SERVICES: ServiceItem[] = [
       "मानसिक शांति एवं सकारात्मकता की प्रार्थना हेतु वैदिक मंत्रों और हवन के साथ संपन्न अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/tanav-badha-nivaran-prayog.jpg",
   },
   {
     id: "28",
@@ -402,7 +402,7 @@ export const SERVICES: ServiceItem[] = [
       "शांति एवं स्वास्थ्य मंगलकामना के लिए वैदिक प्रार्थना और हवन के साथ संपन्न पारंपरिक अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/rog-nivaran-anushthan.jpg",
   },
 
   // CATEGORY 5: GRAHA & PUJA (29-34)
@@ -418,7 +418,7 @@ export const SERVICES: ServiceItem[] = [
       "नवग्रह देवताओं के पूजन एवं पारंपरिक समिधा हवन के साथ संपन्न होने वाला संपूर्ण नवग्रह शांति अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/navagraha-anushthan.jpg",
     featured: true,
   },
   {
@@ -433,7 +433,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक मंत्रोच्चार एवं पारंपरिक आहुतियों के साथ संपन्न होने वाली विशेष ग्रह शांति पूजा।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/uccha-graha-shanti-puja.jpg",
   },
   {
     id: "31",
@@ -447,7 +447,7 @@ export const SERVICES: ServiceItem[] = [
       "पीत पूजन सामग्री, वैदिक मंत्रों एवं प्रार्थनाओं के साथ संपन्न होने वाली पारंपरिक बृहस्पति पूजा।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/brihaspati-puja.jpg",
   },
   {
     id: "32",
@@ -461,7 +461,7 @@ export const SERVICES: ServiceItem[] = [
       "तिल के तेल के दीपक, वैदिक मंत्रों और विधिपूर्वक प्रार्थना के साथ संपन्न होने वाली शनि शांति पूजा।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/shani-puja.jpg",
   },
   {
     id: "33",
@@ -475,7 +475,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक विधि-विधान के अनुसार संपन्न होने वाली पारंपरिक मंगल शांति पूजा एवं हवन।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/mangal-shanti.jpg",
   },
   {
     id: "34",
@@ -489,7 +489,7 @@ export const SERVICES: ServiceItem[] = [
       "वैदिक मंत्रों, हवन एवं शास्त्रीय प्रार्थना के साथ संपन्न होने वाला पारंपरिक केतु शांति अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/ketu-shanti.jpg",
   },
 
   // CATEGORY 6: VASTU (35-37)
@@ -505,7 +505,7 @@ export const SERVICES: ServiceItem[] = [
       "घर एवं कार्यस्थल के लिए कलश पूजन और हवन के साथ संपन्न होने वाला संपूर्ण वास्तु शांति प्रयोग।",
     price: 8000,
     priceType: "fixed",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/vastu-shanti-prayog.jpg",
     featured: true,
   },
   {
@@ -520,7 +520,7 @@ export const SERVICES: ServiceItem[] = [
       "दिशात्मक संतुलन और शुभता हेतु वैदिक मंत्रों के साथ संपन्न होने वाला पारंपरिक वास्तु बलि प्रयोग।",
     price: 8000,
     priceType: "fixed",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/vastu-bali-prayog.jpg",
   },
   {
     id: "37",
@@ -534,7 +534,7 @@ export const SERVICES: ServiceItem[] = [
       "परिसर की शुद्धि एवं शुभता हेतु वैदिक मंत्रों और अर्पण के साथ संपन्न होने वाला दिशा / स्थान बलि प्रयोग।",
     price: 5000,
     priceType: "fixed",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/disha-sthan-bali-prayog.jpg",
   },
 
   // CATEGORY 7: OTHER RITUALS (38-42)
@@ -550,7 +550,7 @@ export const SERVICES: ServiceItem[] = [
       "बच्चों के कल्याण और मंगलकामना हेतु वैदिक आशीर्वाद एवं पवित्र प्रार्थनाओं के साथ संपन्न अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/bal-baal-anushthan.jpg",
   },
   {
     id: "39",
@@ -564,7 +564,7 @@ export const SERVICES: ServiceItem[] = [
       "शास्त्रीय विधि एवं हवन आहुतियों के साथ संपन्न होने वाला पारंपरिक वैदिक काल अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/kaal-anushthan.jpg",
   },
   {
     id: "40",
@@ -578,7 +578,7 @@ export const SERVICES: ServiceItem[] = [
       "आवासीय या व्यावसायिक स्थलों के लिए पवित्र मंत्रों एवं विधि-विधान के साथ संपन्न वास्तु अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/vastu-anushthan.jpg",
   },
   {
     id: "41",
@@ -592,7 +592,7 @@ export const SERVICES: ServiceItem[] = [
       "व्यक्तिगत परामर्श एवं आवश्यकता के अनुसार संपन्न किया जाने वाला विशेष वैदिक उपाय अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/hero-havan.jpg",
+    image: "/images/services/upay-upchar-anushthan.jpg",
   },
   {
     id: "42",
@@ -606,7 +606,7 @@ export const SERVICES: ServiceItem[] = [
       "कलश स्थापना, वैदिक मंत्रोच्चार एवं हवन के साथ संपन्न होने वाला पारंपरिक ग्रह शांति अनुष्ठान।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/graha-shanti-anushthan.jpg",
   },
 
   // CATEGORY 8: CONSULTATION (43-45)
@@ -622,7 +622,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक ज्योतिष सिद्धांतों के अनुसार आपकी जन्म कुंडली का अध्ययन एवं चर्चा करने वाला व्यक्तिगत ज्योतिष परामर्श।",
     price: 2100,
     priceType: "fixed",
-    image: "/images/temple-diya.jpg",
+    image: "/images/services/astrology-consultation.jpg",
   },
   {
     id: "44",
@@ -636,7 +636,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक वास्तु शास्त्र के सिद्धांतों के अनुसार निवास या व्यावसायिक स्थल के लिए वास्तु परामर्श। विवरण एवं शुल्क WhatsApp पर बताया जाता है।",
     price: null,
     priceType: "whatsapp",
-    image: "/images/puja-kalash.jpg",
+    image: "/images/services/vastu-consultation.jpg",
   },
   {
     id: "45",
@@ -650,7 +650,7 @@ export const SERVICES: ServiceItem[] = [
       "पारंपरिक सामुद्रिक शास्त्र के अनुसार हथेली की रेखाओं एवं चिह्नों का अध्ययन एवं चर्चा करने वाला हस्तरेखा परामर्श।",
     price: 1500,
     priceType: "fixed",
-    image: "/images/vedic-yagya.jpg",
+    image: "/images/services/palmistry-consultation.jpg",
   },
 ];
 

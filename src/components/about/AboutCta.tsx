@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { ClipboardList, MapPin, Phone } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 import { BUSINESS_INFO } from "@/lib/constants";
 import {
   LotusOrnament,
@@ -33,7 +34,7 @@ export default function AboutCta() {
 
             <div className={styles.ctaActions}>
               <a
-                href={BUSINESS_INFO.whatsappUrl}
+                href={buildGeneralWhatsAppUrl(lang)}
                 target="_blank"
                 rel="noopener noreferrer"
                 className={styles.waBtn}

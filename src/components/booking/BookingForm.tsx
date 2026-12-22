@@ -7,7 +7,11 @@ import { SERVICES, getServiceBySlug } from "@/data/services";
 import { CATEGORIES } from "@/data/categories";
 import { useLanguage } from "@/context/LanguageContext";
 import { BUSINESS_INFO } from "@/lib/constants";
-import { buildBookingWhatsAppUrl, formatPrice } from "@/lib/whatsapp";
+import {
+  buildBookingWhatsAppUrl,
+  buildGeneralWhatsAppUrl,
+  formatPrice,
+} from "@/lib/whatsapp";
 import styles from "./BookingForm.module.css";
 
 interface FormErrors {
@@ -84,7 +88,7 @@ export default function BookingForm() {
 
     const selected = getServiceBySlug(serviceSlug);
     const serviceDisplayName = selected
-      ? `${selected.nameEn} (${formatPrice(selected.price, "en")})`
+      ? `${lang === "hi" ? selected.nameHi : selected.nameEn} (${formatPrice(selected.price, lang)})`
       : serviceSlug;
 
     const url = buildBookingWhatsAppUrl({
@@ -95,7 +99,7 @@ export default function BookingForm() {
       preferredTime,
       location,
       message,
-    });
+    }, lang);
 
     setGeneratedUrl(url);
     window.open(url, "_blank", "noopener,noreferrer");
@@ -370,7 +374,7 @@ export default function BookingForm() {
                   <span>+91 {BUSINESS_INFO.phone}</span>
                 </a>
                 <a
-                  href={BUSINESS_INFO.whatsappUrl}
+                  href={buildGeneralWhatsAppUrl(lang)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-outline"

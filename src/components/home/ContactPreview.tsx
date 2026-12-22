@@ -4,6 +4,7 @@ import React from "react";
 import Link from "next/link";
 import { Phone, MapPin, MessageCircle, ArrowRight } from "lucide-react";
 import { useLanguage } from "@/context/LanguageContext";
+import { buildGeneralWhatsAppUrl } from "@/lib/whatsapp";
 import { BUSINESS_INFO } from "@/lib/constants";
 import styles from "./HomeSections.module.css";
 
@@ -68,7 +69,7 @@ export default function ContactPreview() {
               </span>
             </a>
             <a
-              href={BUSINESS_INFO.whatsappUrl}
+              href={buildGeneralWhatsAppUrl(lang)}
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-whatsapp"
